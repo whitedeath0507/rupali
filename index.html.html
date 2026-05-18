@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>For Rupali 💖</title>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700;900&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+:root {
+  --pink:#FF5FA0; --pink2:#FF85BB; --deep:#D63880;
+  --pale:#FFF0F8; --rose:#FFE0EF; --lav:#F3E8FF;
+  --peach:#FFE8D6; --mint:#DFFAF0; --yellow:#FFF8C4;
+  --text:#3D1535; --muted:#A06080; --white:#fff;
+}
+html { scroll-behavior:smooth; }
+body {
+  background:var(--pale);
+  font-family:'Nunito',sans-serif;
+  color:var(--text);
+  overflow-x:hidden;
+  max-width:480px;
+  margin:0 auto;
+}
+
+/* ── HERO ── */
+.hero {
+  min-height:100svh;
+  display:flex; flex-direction:column;
+  align-items:center; justify-content:center;
+  text-align:center;
+  padding:2rem 1.5rem 5rem;
+  background:linear-gradient(160deg,#FFF0F8 0%,#FFE0F0 60%,#F5E0FF 100%);
+  position:relative; overflow:hidden;
+}
+.hero .blob { position:absolute; border-radius:50%; pointer-events:none; }
+.hero .b1 { width:220px;height:220px;background:rgba(255,95,160,0.12);top:-50px;right:-50px; }
+.hero .b2 { width:160px;height:160px;background:rgba(201,123,255,0.12);bottom:80px;left:-40px; }
+.hero .b3 { width:100px;height:100px;background:rgba(255,150,200,0.1);bottom:160px;right:20px; }
+
+.av {
+  width:110px;height:110px;border-radius:50%;
+  background:linear-gradient(135deg,#FFB3D9,#FF5FA0,#C97BFF);
+  display:flex;align-items:center;justify-content:center;
+  font-size:3.2rem; margin:0 auto 1.2rem;
+  box-shadow:0 0 0 8px rgba(255,95,160,0.15),0 0 0 16px rgba(255,95,160,0.07);
+  animation:avpulse 2.5s ease-in-out infinite;
+  position:relative;z-index:1;
+}
+@keyframes avpulse {
+  0%,100%{box-shadow:0 0 0 8px rgba(255,95,160,0.15),0 0 0 16px rgba(255,95,160,0.07);}
+  50%{box-shadow:0 0 0 14px rgba(255,95,160,0.2),0 0 0 26px rgba(255,95,160,0.09);}
+}
+.for-lbl { font-size:0.72rem;letter-spacing:4px;color:var(--muted);font-weight:800;text-transform:uppercase;position:relative;z-index:1; }
+.h-name {
+  font-family:'Dancing Script',cursive;font-size:4.8rem;font-weight:900;
+  background:linear-gradient(135deg,#FF5FA0,#C97BFF);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+  line-height:1.05;position:relative;z-index:1;
+}
+.h-sub { font-size:0.9rem;color:var(--muted);font-weight:700;margin-top:0.4rem;position:relative;z-index:1; }
+.h-hearts { display:flex;gap:0.5rem;margin-top:1.2rem;position:relative;z-index:1; }
+.h-hearts span { font-size:1.5rem;animation:hb 1.2s ease-in-out infinite; }
+.h-hearts span:nth-child(2){animation-delay:0.2s;}
+.h-hearts span:nth-child(3){animation-delay:0.4s;}
+@keyframes hb{0%,100%{transform:scale(1);}50%{transform:scale(1.3);}}
+.scroll-hint { position:absolute;bottom:1.5rem;font-size:1.3rem;animation:bob 1.5s infinite;z-index:1; }
+@keyframes bob{0%,100%{transform:translateY(0);}50%{transform:translateY(8px);}}
+
+/* ── TICKER ── */
+.ticker { background:var(--pink);padding:0.5rem 0;overflow:hidden;white-space:nowrap; }
+.ticker-inner {
+  display:inline-block;color:white;font-size:0.75rem;font-weight:800;
+  letter-spacing:2px;animation:tick 18s linear infinite;
+}
+@keyframes tick{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+
+/* ── SECTIONS ── */
+.sec { padding:2.5rem 1.2rem; }
+.sec.alt { background:linear-gradient(135deg,#FFF5FB,#F5EEFF); }
+
+.badge {
+  display:inline-block;background:var(--rose);color:var(--pink);
+  font-size:0.68rem;font-weight:800;letter-spacing:2px;text-transform:uppercase;
+  padding:5px 14px;border-radius:99px;margin-bottom:0.6rem;
+}
+.stitle {
+  font-family:'Dancing Script',cursive;font-size:2.1rem;font-weight:900;
+  color:var(--text);margin-bottom:1.3rem;line-height:1.2;
+}
+.stitle .pk { color:var(--pink); }
+
+/* ── LETTER ── */
+.letter {
+  background:white;border-radius:22px;padding:1.6rem 1.4rem;
+  box-shadow:0 8px 32px rgba(255,95,160,0.13);
+  font-size:0.95rem;line-height:1.95;color:var(--text);
+  border-top:4px solid var(--pink);position:relative;
+}
+.letter .em { color:var(--deep);font-weight:800; }
+
+/* ── QUALITIES ── */
+.qgrid { display:grid;grid-template-columns:1fr 1fr;gap:0.9rem; }
+.qcard {
+  border-radius:18px;padding:1.2rem 1rem;text-align:center;
+  box-shadow:0 4px 16px rgba(0,0,0,0.06);transition:transform 0.3s;
+}
+.qcard:active{transform:scale(0.97);}
+.qcard.c1{background:var(--rose);}
+.qcard.c2{background:var(--lav);}
+.qcard.c3{background:var(--peach);}
+.qcard.c4{background:var(--mint);}
+.qcard.c5{background:var(--yellow);}
+.qcard.c6{background:#FFE4F8;}
+.qi{font-size:2rem;display:block;margin-bottom:0.5rem;}
+.qt{font-weight:800;font-size:0.85rem;color:var(--text);}
+.qs{font-size:0.78rem;color:var(--muted);margin-top:3px;line-height:1.5;}
+
+/* ── TIMELINE ── */
+.timeline{position:relative;padding-left:2rem;}
+.timeline::before{
+  content:'';position:absolute;left:0.55rem;top:0;bottom:0;
+  width:3px;background:linear-gradient(180deg,var(--pink),#C97BFF,var(--pink2));border-radius:99px;
+}
+.titem{
+  position:relative;margin-bottom:1.2rem;background:white;
+  border-radius:18px;padding:1.2rem 1.2rem;
+  box-shadow:0 4px 16px rgba(255,95,160,0.1);
+}
+.titem::before{
+  content:'';position:absolute;left:-1.65rem;top:1rem;
+  width:12px;height:12px;background:var(--pink);
+  border:2px solid white;border-radius:50%;
+  box-shadow:0 0 0 3px rgba(255,95,160,0.25);
+}
+.ttag{
+  display:inline-block;background:var(--rose);color:var(--deep);
+  font-size:0.68rem;font-weight:800;letter-spacing:1px;
+  padding:3px 10px;border-radius:99px;margin-bottom:0.4rem;
+}
+.ttext{font-size:0.9rem;color:var(--muted);line-height:1.75;}
+
+/* ── ASK SECTION ── */
+.ask-sec {
+  padding:2.5rem 1.2rem 3rem;
+  background:linear-gradient(160deg,#FFF0F8,#F0E0FF);
+  text-align:center;
+}
+.ask-bubble {
+  background:white;border-radius:28px;padding:2rem 1.5rem;
+  box-shadow:0 12px 40px rgba(255,95,160,0.18);
+  border:2px dashed var(--pink2);
+  position:relative;
+}
+.ask-emoji { font-size:3.5rem;display:block;animation:hb 1.2s ease-in-out infinite;margin-bottom:0.75rem; }
+.ask-title {
+  font-family:'Dancing Script',cursive;font-size:2rem;font-weight:900;
+  color:var(--text);margin-bottom:0.5rem;line-height:1.2;
+}
+.ask-sub { font-size:0.9rem;color:var(--muted);font-weight:600;margin-bottom:1.8rem;line-height:1.6; }
+
+.btn-yes {
+  display:block;width:100%;padding:1rem;
+  background:linear-gradient(135deg,var(--pink),#C97BFF);
+  color:white;font-family:'Nunito',sans-serif;font-size:1.1rem;font-weight:900;
+  border:none;border-radius:99px;margin-bottom:0.75rem;
+  box-shadow:0 6px 20px rgba(255,95,160,0.35);
+  cursor:pointer;transition:transform 0.2s,box-shadow 0.2s;
+  letter-spacing:1px;
+}
+.btn-yes:active{transform:scale(0.97);}
+
+.btn-no {
+  display:block;width:100%;padding:0.9rem;
+  background:white;color:var(--muted);
+  font-family:'Nunito',sans-serif;font-size:1rem;font-weight:800;
+  border:2px solid var(--rose);border-radius:99px;
+  cursor:pointer;transition:all 0.3s;
+  position:relative;
+}
+
+/* ── YES SCREEN ── */
+.yes-screen {
+  display:none;
+  padding:3rem 1.2rem;
+  background:linear-gradient(135deg,#FF5FA0,#C97BFF);
+  text-align:center;min-height:100svh;
+  align-items:center;justify-content:center;flex-direction:column;
+}
+.yes-screen.show { display:flex; }
+.yes-emoji { font-size:5rem;display:block;animation:hb 0.8s ease-in-out infinite;margin-bottom:1rem; }
+.yes-title {
+  font-family:'Dancing Script',cursive;font-size:3rem;font-weight:900;
+  color:white;margin-bottom:1rem;line-height:1.2;
+}
+.yes-msg { font-size:1rem;color:rgba(255,255,255,0.9);font-weight:700;line-height:1.9;max-width:340px; }
+.confetti-box { font-size:2rem;margin-top:1.5rem;animation:spin 2s linear infinite; }
+@keyframes spin{0%{transform:rotate(0);}100%{transform:rotate(360deg);}}
+
+/* ── FOOTER ── */
+footer {
+  text-align:center;padding:1.5rem;
+  color:var(--muted);font-size:0.8rem;font-weight:700;letter-spacing:1px;
+}
+
+/* ── REVEAL ── */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity 0.6s ease,transform 0.6s ease;}
+.reveal.show{opacity:1;transform:translateY(0);}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div class="blob b3"></div>
+  <div class="av">🌸</div>
+  <p class="for-lbl">This page is for</p>
+  <h1 class="h-name">Rupali</h1>
+  <p class="h-sub">My most special person 💕</p>
+  <div class="h-hearts">
+    <span>💖</span><span>🌸</span><span>💖</span>
+  </div>
+  <div class="scroll-hint">🌸</div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker">
+  <span class="ticker-inner">
+    💖 RUPALI &nbsp;·&nbsp; 🌸 BEST FRIEND &nbsp;·&nbsp; ✨ FOREVER &nbsp;·&nbsp; 💕 SO SPECIAL &nbsp;·&nbsp; 🌷 THANK YOU &nbsp;·&nbsp; 💗 YOU ARE CHERISHED &nbsp;·&nbsp;
+    💖 RUPALI &nbsp;·&nbsp; 🌸 BEST FRIEND &nbsp;·&nbsp; ✨ FOREVER &nbsp;·&nbsp; 💕 SO SPECIAL &nbsp;·&nbsp; 🌷 THANK YOU &nbsp;·&nbsp; 💗 YOU ARE CHERISHED &nbsp;·&nbsp;
+  </span>
+</div>
+
+
+
+<!-- QUALITIES -->
+<section class="sec alt reveal">
+  <span class="badge">💫 What I admire about you</span>
+  <h2 class="stitle">You Are <span class="pk">So Special</span> 💖</h2>
+  <div class="qgrid">
+    <div class="qcard c1"><span class="qi">🌸</span><div class="qt">So Kind</div><div class="qs">Your kindness makes everyone feel so warm and cared for.</div></div>
+    <div class="qcard c2"><span class="qi">😂</span><div class="qt">So Funny</div><div class="qs">You make me laugh every single day.</div></div>
+    <div class="qcard c3"><span class="qi">💪</span><div class="qt">So Strong</div><div class="qs">You inspire me with your strength.</div></div>
+    <div class="qcard c4"><span class="qi">🤝</span><div class="qt">Always There</div><div class="qs">You never leave me alone. Ever.</div></div>
+    <div class="qcard c5"><span class="qi">✨</span><div class="qt">So Genuine</div><div class="qs">Real, honest, and truly yourself.</div></div>
+    <div class="qcard c6"><span class="qi">🌷</span><div class="qt">So Beautiful</div><div class="qs">Inside and out, you shine bright.</div></div>
+  </div>
+</section>
+
+
+
+<!-- WILL YOU BE MY BEST FRIEND -->
+<section class="ask-sec reveal" id="askSec">
+  <div class="ask-bubble">
+    <span class="ask-emoji">🥺</span>
+    <h2 class="ask-title">Rupali... I have<br>something to ask 💕</h2>
+    <p class="ask-sub">
+      You are so kind, so funny, and so special to me.<br>
+      Satyam wants to officially ask you — 🌸
+    </p>
+    <button class="btn-yes" onclick="sayYes()">💖 Yes! I'll be your Best Friend! 💖</button>
+    <button class="btn-no" id="noBtn" onclick="runAway()" onmouseover="runAway()" ontouchstart="runAway(event)">Hmm let me think... 🤔</button>
+    <p id="noHint" style="display:none;margin-top:3.5rem;font-size:0.85rem;color:var(--pink);font-weight:800;"></p>
+  </div>
+</section>
+
+<!-- YES SCREEN -->
+<section class="yes-screen" id="yesScreen">
+  <span class="yes-emoji">🎉</span>
+  <h2 class="yes-title">Yay Rupali!! 🥳💖</h2>
+  <p class="yes-msg">
+    You said YES!! 🎊<br><br>
+    Satyam is the happiest person right now! 🥹<br><br>
+    You are now officially his<br><strong>Best Friend Forever 💖🌸</strong><br><br>
+    Thank you for being so amazing, Rupali. You deserve all the happiness in the world! 🌷✨
+  </p>
+  <div class="confetti-box">🎊 💖 🌸 🎉 💕 ✨</div>
+</section>
+
+<footer id="mainFooter">
+  Made with 💖 by Satyam &nbsp;·&nbsp; Just for Rupali 🌸
+</footer>
+
+<script>
+function sayYes() {
+  document.getElementById('askSec').style.display = 'none';
+  document.getElementById('mainFooter').style.display = 'none';
+  const ys = document.getElementById('yesScreen');
+  ys.classList.add('show');
+  // burst confetti emoji
+  for (let i = 0; i < 18; i++) {
+    const el = document.createElement('div');
+    el.textContent = ['💖','🌸','✨','💕','🎉','🌷'][Math.floor(Math.random()*6)];
+    el.style.cssText = `
+      position:fixed;pointer-events:none;z-index:9999;
+      font-size:${1.2+Math.random()}rem;
+      left:${Math.random()*100}vw;
+      top:-2rem;
+      animation:fall ${2+Math.random()*2}s linear forwards;
+    `;
+    document.body.appendChild(el);
+    setTimeout(() => el.remove(), 4000);
+  }
+}
+
+let noCount = 0;
+function runAway(e) {
+  if (e) { e.preventDefault(); e.stopPropagation(); }
+  noCount++;
+  const btn = document.getElementById('noBtn');
+  const bubble = btn.closest('.ask-bubble');
+  const bw = bubble.offsetWidth;
+  const bh = bubble.offsetHeight;
+  const btnW = btn.offsetWidth;
+  const btnH = btn.offsetHeight;
+
+  // random position inside bubble, away from edges
+  const maxX = bw - btnW - 24;
+  const maxY = bh - btnH - 16;
+  const rx = Math.floor(12 + Math.random() * Math.max(maxX, 20));
+  const ry = Math.floor(8 + Math.random() * Math.max(maxY, 20));
+
+  btn.style.position = 'absolute';
+  btn.style.left = rx + 'px';
+  btn.style.top = ry + 'px';
+  btn.style.transition = 'all 0.25s cubic-bezier(.68,-0.55,.27,1.55)';
+  btn.style.width = 'auto';
+  btn.style.margin = '0';
+
+  // make bubble relative so button moves inside it
+  bubble.style.position = 'relative';
+  bubble.style.minHeight = (bh + 20) + 'px';
+
+  const msgs = [
+    "Nope! 😜","Run away! 🏃","Catch me! 😂",
+    "Not today! 🙈","Too slow! 😆","Hehe! 🤭",
+    "Nice try! 😝","Never! 🏃‍♀️","Almost! 😅","Keep trying! 💨"
+  ];
+  btn.textContent = msgs[noCount % msgs.length];
+
+  // after 5 tries, show a funny message
+  if (noCount >= 5) {
+    const hint = document.getElementById('noHint');
+    hint.style.display = 'block';
+    hint.textContent = ["It keeps running! 😂 Just press YES! 💖",
+      "Stop chasing it! Say YES! 🥺💕",
+      "The NO button doesn't want to be pressed! 😆"][Math.floor(Math.random()*3)];
+  }
+}
+
+// scroll reveal
+const obs = new IntersectionObserver(es => {
+  es.forEach(e => { if(e.isIntersecting) e.target.classList.add('show'); });
+}, { threshold: 0.1 });
+document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+
+// confetti fall animation
+const style = document.createElement('style');
+style.textContent = `@keyframes fall { to { transform: translateY(110vh) rotate(360deg); opacity:0; } }`;
+document.head.appendChild(style);
+</script>
+</body>
+</html>
